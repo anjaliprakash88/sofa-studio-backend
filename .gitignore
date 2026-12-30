@@ -1,0 +1,21 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Django
+media/
+staticfiles/
+db.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
